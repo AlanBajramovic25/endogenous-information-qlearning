@@ -223,10 +223,10 @@ def policy_stability(
         )
 
         firm_1.update(state_1, action_1, profit_1, next_state_1)
-        firm_2.update(state_2, action_2, profit_2, next_state_1)
+        firm_2.update(state_2, action_2, profit_2, next_state_2)
 
         previous_action_1 = action_1
-        previous_actions_2 = action_2 
+        previous_action_2 = action_2 
 
         if t+1 in checkpoints : 
             policy_1 = np.argmax(firm_1.q_table, axis = 1)

@@ -1,5 +1,13 @@
 #Endogenous information acquisition and Qlearning in Bertrand competition 
 
+**Author:** Alan Bajramovic  
+**Student ID:** 21809058  
+**University:** HEC Lausanne — University of Lausanne  
+**Course:** Advanced Data Analysis 2026  
+**Academic Year:** 2026–2027
+
+**Research Report:** [View PDF](report/ADA_Alan_Bajramovic.pdf)
+
 ## overview 
 
 this project investigates how endogenous information acquisition affects algorithmic pricing in repeated Bertrand competition. 
